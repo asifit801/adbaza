@@ -1,0 +1,53 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String    @id @default(cuid())
+  name         String
+  email        String    @unique
+  passwordHash String
+  phone        String?
+  createdAt    DateTime  @default(now())
+  listings     Listing[]
+  reports      Report[]
+}
+
+model Listing {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  pricePkr    Int
+  category    String
+  city        String   @default("Rawalpindi")
+  area        String
+  phone       String
+  whatsapp    String?
+  images      String   @default("[]")
+  status      String   @default("active") // active | sold | deleted
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+  reports     Report[]
+
+  @@index([category, status])
+  @@index([city, status])
+  @@index([createdAt])
+}
+
+model Report {
+  id        String   @id @default(cuid())
+  reason    String
+  details   String?
+  createdAt DateTime @default(now())
+  listingId String
+  listing   Listing  @relation(fields: [listingId], references: [id])
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+}
