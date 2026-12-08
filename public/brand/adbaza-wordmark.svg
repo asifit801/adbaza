@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 36" fill="none" role="img" aria-label="Adbaza">
+  <!-- Wordmark-focused primary: Ad in ink, baza in bright teal -->
+  <text
+    x="0"
+    y="26"
+    font-family="Syne, Arial Black, sans-serif"
+    font-size="26"
+    font-weight="800"
+    letter-spacing="-0.045em"
+  >
+    <tspan fill="#0B1F2A">Ad</tspan><tspan fill="#00C2B8">baza</tspan>
+  </text>
+</svg>

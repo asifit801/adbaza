@@ -16,7 +16,9 @@ export default async function HomePage() {
   return (
     <>
       <section className="shell hero">
-        <p className="hero-brand">Adbaza</p>
+        <p className="hero-brand">
+          Ad<span className="brand-baza">baza</span>
+        </p>
         <h1>Free local ads for Rawalpindi</h1>
         <p className="hero-copy">
           Buy and sell nearby — property, phones, furniture, bikes, and jobs. Post in minutes,

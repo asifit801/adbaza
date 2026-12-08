@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adbaza logo options</title>
+    <style>
+      :root {
+        --ink: #0b1f2a;
+        --paper: #f7fafc;
+        --accent: #00c2b8;
+        --surface: #ffffff;
+        --line: rgba(11, 31, 42, 0.14);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Syne, Figtree, system-ui, sans-serif;
+        background: linear-gradient(180deg, #fff, var(--paper));
+        color: var(--ink);
+        padding: 2rem;
+      }
+      h1 {
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        margin: 0 0 0.35rem;
+      }
+      .lead { color: #3d5563; margin: 0 0 1.75rem; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1rem;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 1.25rem;
+      }
+      .card h2 {
+        margin: 0 0 0.35rem;
+        font-size: 1rem;
+        font-weight: 700;
+      }
+      .card p {
+        margin: 0 0 1rem;
+        color: #3d5563;
+        font-size: 0.9rem;
+      }
+      .stage {
+        min-height: 120px;
+        display: grid;
+        place-items: center;
+        border-radius: 8px;
+        border: 1px dashed var(--line);
+        background: #fff;
+      }
+      .stage.dark { background: var(--ink); }
+      .wordmark {
+        font-family: Syne, Arial Black, sans-serif;
+        font-weight: 800;
+        font-size: 2.4rem;
+        letter-spacing: -0.045em;
+        line-height: 1;
+      }
+      .ad { color: var(--ink); }
+      .baza { color: var(--accent); }
+      .stage.dark .ad { color: #fff; }
+      img { max-width: 100%; height: auto; display: block; }
+      .favicon { width: 64px; height: 64px; }
+      .primary-tag {
+        display: inline-block;
+        background: var(--ink);
+        color: #fff;
+        font-size: 0.72rem;
+        font-weight: 700;
+        padding: 0.2rem 0.45rem;
+        border-radius: 4px;
+        margin-bottom: 0.65rem;
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <h1>Adbaza logo options</h1>
+    <p class="lead">Primary: wordmark with bright accent on “baza”. Mark and badge remain optional.</p>
+    <div class="grid">
+      <section class="card">
+        <span class="primary-tag">PRIMARY</span>
+        <h2>Wordmark (nav / hero)</h2>
+        <p>Ad in ink + baza in teal — high contrast on bright paper.</p>
+        <div class="stage">
+          <div class="wordmark"><span class="ad">Ad</span><span class="baza">baza</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <span class="primary-tag">PRIMARY · FAVICON</span>
+        <h2>Favicon (compact wordmark)</h2>
+        <p>Dark tile with Ad + accent b for small sizes.</p>
+        <div class="stage dark">
+          <img class="favicon" src="/favicon.svg" alt="Favicon" />
+        </div>
+      </section>
+      <section class="card">
+        <h2>Optional · A-mark</h2>
+        <p>Bazaar-stall A for icons / alternate lockups.</p>
+        <div class="stage">
+          <img src="/brand/adbaza-mark.svg" width="72" height="72" alt="A-mark" />
+        </div>
+      </section>
+      <section class="card">
+        <h2>Optional · Badge</h2>
+        <p>Square badge with Adb wordmark accent.</p>
+        <div class="stage">
+          <img src="/brand/adbaza-badge.svg" width="88" height="88" alt="Badge" />
+        </div>
+      </section>
+      <section class="card">
+        <h2>SVG wordmark asset</h2>
+        <p>File under /brand/adbaza-wordmark.svg</p>
+        <div class="stage">
+          <img src="/brand/adbaza-wordmark.svg" width="220" alt="Wordmark SVG" />
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

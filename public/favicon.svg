@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Compact wordmark treatment for favicon: Ad + accent b -->
+  <rect width="32" height="32" rx="6" fill="#0B1F2A"/>
+  <text
+    x="16"
+    y="22"
+    text-anchor="middle"
+    font-family="Syne, Arial Black, sans-serif"
+    font-size="14"
+    font-weight="800"
+    letter-spacing="-0.06em"
+  >
+    <tspan fill="#FFFFFF">Ad</tspan><tspan fill="#00C2B8">b</tspan>
+  </text>
+</svg>

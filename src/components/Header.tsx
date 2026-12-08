@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getSession } from "@/lib/auth";
+import { AdbazaLogo } from "./brand/AdbazaLogo";
 import { LogoutButton } from "./LogoutButton";
 
 export async function Header() {
@@ -9,8 +10,7 @@ export async function Header() {
     <header className="site-header">
       <div className="shell header-inner">
         <Link href="/" className="brand-mark" aria-label="Adbaza home">
-          <span className="brand-dot" aria-hidden />
-          Adbaza
+          <AdbazaLogo variant="wordmark" />
         </Link>
         <nav className="header-nav" aria-label="Primary">
           <Link href="/search">Browse</Link>
