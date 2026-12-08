@@ -49,3 +49,4 @@ next-env.d.ts
 /public/uploads/listings/*
 !/public/uploads/listings/.gitkeep
 !/public/uploads/seed/
+.neon
