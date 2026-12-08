@@ -6,7 +6,9 @@ export function Footer() {
     <footer className="site-footer">
       <div className="shell footer-inner">
         <div>
-          <p className="footer-brand">Adbaza</p>
+          <p className="footer-brand">
+            Ad<span className="brand-baza">baza</span>
+          </p>
           <p className="muted">Free local ads for {CITY}. Buy, sell, hire — nearby.</p>
         </div>
         <div className="footer-links">
