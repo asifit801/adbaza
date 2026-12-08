@@ -1,5 +1,9 @@
+import { config as loadEnv } from "dotenv";
 import { PrismaClient } from "@prisma/client";
 import bcrypt from "bcryptjs";
+
+// neon env pull / neon deploy write into .env.local
+loadEnv({ path: [".env.local", ".env"] });
 
 const prisma = new PrismaClient();
 
