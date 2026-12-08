@@ -19,11 +19,8 @@ export default async function HomePage() {
         <p className="hero-brand">
           Ad<span className="brand-baza">baza</span>
         </p>
-        <h1>Free local ads for Rawalpindi</h1>
-        <p className="hero-copy">
-          Buy and sell nearby — property, phones, furniture, bikes, and jobs. Post in minutes,
-          contact by phone or WhatsApp.
-        </p>
+        <h1>Buy &amp; sell in Rawalpindi</h1>
+        <p className="hero-copy">Free ads · WhatsApp-ready · Local only</p>
         <SearchForm />
         <div className="hero-stage" aria-hidden>
           <p className="hero-stage-label">Your neighbourhood marketplace</p>
