@@ -22,8 +22,26 @@ export default async function HomePage() {
         <h1>Buy &amp; sell in Rawalpindi</h1>
         <p className="hero-copy">Free ads · WhatsApp-ready · Local only</p>
         <SearchForm />
-        <div className="hero-stage" aria-hidden>
-          <p className="hero-stage-label">Your neighbourhood marketplace</p>
+        <div className="hero-stage">
+          <div className="hero-stage-atmosphere" aria-hidden>
+            <span className="hero-stage-word hero-stage-word-buy">BUY</span>
+            <span className="hero-stage-word hero-stage-word-sell">SELL</span>
+            <span className="hero-stage-beam" />
+          </div>
+          <div className="hero-stage-content">
+            <h2 className="hero-stage-title">Local deals. Ready to move.</h2>
+            <p className="hero-stage-text">
+              Browse what&apos;s nearby — or post free and reach buyers on WhatsApp.
+            </p>
+            <div className="hero-stage-actions">
+              <Link href="/post" className="btn hero-stage-cta-primary">
+                Post an ad
+              </Link>
+              <Link href="/search" className="btn hero-stage-cta-secondary">
+                Browse ads
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
