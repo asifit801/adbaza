@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Figtree, Syne } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import "./globals.css";
@@ -42,6 +43,7 @@ export default function RootLayout({
           <main className="page-main">{children}</main>
           <Footer />
         </div>
+        <Analytics />
       </body>
     </html>
   );
